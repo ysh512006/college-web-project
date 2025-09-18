@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تواصل معنا</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- إضافة Font Awesome للأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand text-white fw-bold" href="index.html">
+                <i class="fas fa-store me-2"></i>المتجر
+            </a>
+            <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+                    <li class="nav-item"><a class="nav-link" href="products.html">المنتجات</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">من نحن</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">تواصل معنا</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">تسجيل الدخول</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Form -->
+    <section class="contact mt-4">
+        <h2 class="text-center mb-4" style="margin-top: 5rem;">
+            <i class="fas fa-envelope me-2 " style=" padding-left: 1rem;"></i>تواصل معنا
+        </h2>
+        <form>
+            <div class="mb-3">
+                <label class="form-label required">الاسم الكامل</label>
+                <input type="text" class="form-control" placeholder="أدخل اسمك الكامل" pattern="[A-Za-z\u0600-\u06FF\s]{2,50}" title="يجب أن يحتوي الاسم على أحرف فقط (2-50 حرف)" required>
+            </div>
+            <div class="mb-3">
+                <label class="form-label required">البريد الإلكتروني</label>
+                <input type="email" class="form-control" placeholder="example@domain.com" title="أدخل بريدًا إلكترونيًا صالحًا" required>
+            </div>
+            <div class="mb-3">
+                <label class="form-label">رقم الهاتف</label>
+                <input type="tel" class="form-control" placeholder="+967770000000" pattern="[\+]96777[0-9]{7}" title="يجب أن يبدأ الرقم ب 967+ ثم 9 أرقام مبدوأه ب77 ">
+            </div>
+            <div class="mb-3">
+                <label class="form-label required">الرسالة</label>
+                <textarea class="form-control" rows="4" placeholder="اكتب رسالتك هنا..." minlength="10" title="يجب أن تحتوي الرسالة على الأقل على 10 أحرف" required></textarea>
+            </div>
+            <button class="btn btn-dark w-100">
+                <i class="fas fa-paper-plane me-2"></i>إرسال
+            </button>
+        </form>
+
+        <!-- وسائل التواصل الاجتماعي -->
+        <div class="text-center mt-4">
+            <p>أو تواصل معنا عبر:</p>
+            <div class="d-flex justify-content-center gap-3 mt-2">
+                <a href="#" class="text-dark fs-4"><i class="fab fa-whatsapp"></i></a>
+                <a href="#" class="text-dark fs-4"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="text-dark fs-4"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 جميع الحقوق محفوظة - يوسف الشرفي</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

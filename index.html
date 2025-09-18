@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>المتجر - الصفحة الرئيسية</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- WowSlider -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/wowslider/1.0.1/style.css"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wowslider/1.0.1/wowslider.js"></script>
+    <!-- Font Awesome --> <!--مكتبة أيقونات جاهزه-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/index.css" />
+    <link rel="stylesheet" href="WOWSlider-master/sample/styles/style.css" />
+  </head>
+  <body>
+    <!-- Navbar --> <!--عناصر التنقل العلوية-->
+    <nav class="navbar navbar-expand-lg fixed-top">
+      <div class="container">
+        <a class="navbar-brand text-white fw-bold" href="index.html">المتجر</a>
+        <button
+          class="navbar-toggler bg-light"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">الرئيسية</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="products.html">المنتجات</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">من نحن</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">تواصل معنا</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="login.html">تسجيل الدخول</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- WowSlider -->
+    <!-- <div id="wowslider-container1" class="mt-4">
+    <div class="ws_images">
+      <ul>
+        <li><img src="images/slider1.jpeg" alt="أزياء رجالية" title="أزياء رجالية" id="wows1_0"/></li>
+        <li><img src="images/slider2.jpeg" alt="أزياء نسائية" title="أزياء نسائية" id="wows1_1"/></li>
+        <li><img src="images/women1.jpg" alt="عروض خاصة" title="عروض خاصة" id="wows1_2"/></li>
+      </ul>
+    </div>
+    <div class="ws_bullets">
+      <a href="#" title="أزياء رجالية">1</a>
+      <a href="#" title="أزياء نسائية">2</a>
+      <a href="#" title="عروض خاصة">3</a>
+    </div>
+  </div> -->
+    <!-- Slider --> <!--مكتبة خارجية جاهزة -->
+    <div id="wowslider-container" class="container mt-4">
+      <div class="ws_images">
+        <ul>
+          <li>
+            <img
+              src="WOWSlider-master/sample/images/slide1new.jpeg"
+              alt=""
+              title=""
+              id="wows_0"
+            />
+          </li>
+          <li>
+            <img
+              src="WOWSlider-master/sample/images/slide2new.jpg"
+              alt=""
+              title="خصم 50 %"
+              id="wows_1"
+            />
+          </li>
+          <li>
+            <img
+              src="WOWSlider-master/sample/images/slide3new.jpg"
+              alt=""
+              title=""
+              id="wows_2"
+            />
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Intro -->
+    <section class="intro">
+      <h2>مرحباً بكم في متجر يوسف الشرفي</h2>
+      <p>أفضل الأزياء الرجالية والنسائية بتصميم عصري وجودة عالية.</p>
+    </section>
+
+    <!-- Services with Flexbox -->
+    <section class="services">
+      <div class="service-card">
+        <i class="fas fa-shipping-fast fa-3x mb-3 text-primary"></i>
+        <h4>شحن سريع</h4>
+        <p>شحن مجاني لجميع الطلبات فوق 200 ريال</p>
+      </div>
+      <div class="service-card">
+        <i class="fas fa-undo-alt fa-3x mb-3 text-primary"></i>
+        <h4>إرجاع سهل</h4>
+        <p>إرجاع المنتجات خلال 14 يومًا من الشراء</p>
+      </div>
+      <div class="service-card">
+        <i class="fas fa-headset fa-3x mb-3 text-primary"></i>
+        <h4>دعم فني</h4>
+        <p>خدمة عملاء متاحة 24/7 لمساعدتك</p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer><p>© 2025 جميع الحقوق محفوظة - يوسف الشرفي</p></footer>
+
+    <script>
+      // تهيئة WowSlider
+      document.addEventListener("DOMContentLoaded", function () {
+        if (typeof wowslider_initialised === "undefined") {
+          window.wowslider_initialised = true;
+          new WOWSlider().init({
+            id: "wowslider-container1",
+            effect: "slide",
+            width: "100%",
+            height: "450",
+            buttons: true,
+            auto: true,
+            interval: 4000,
+          });
+        }
+      });
+    </script>
+    <script src="WOWSlider-master/sample/jquery-1.7.2.min.js"></script>
+    <script type="text/javascript" src="WOWSlider-master/wowslider.js"></script>
+    <script
+      type="text/javascript"
+      src="WOWSlider-master/sample/script.js"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
